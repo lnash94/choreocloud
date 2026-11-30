@@ -1,0 +1,9 @@
+[package]
+org = "hansaninissanka"
+name = "choreoc"
+version = "0.1.0"
+distribution = "2201.14.2"
+title = "choreoC"
+
+[build-options]
+sticky = true
